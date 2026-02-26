@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio | References</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Playfair Display Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, #0a1f44, #102b5c);
+            color: #000;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: #0a1f44;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        section {
+            background: #ffffff;
+            padding: 50px;
+            max-width: 800px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            border-left: 8px solid #f4c430;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+        }
+
+        section p {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            margin-bottom: 25px;
+            color: #000;
+        }
+
+        section p em {
+            font-style: italic;
+            color: #0a1f44;
+            font-weight: 600;
+        }
+
+        a {
+            color: #f4c430;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #0a1f44;
+        }
+
+        footer {
+            background: #ffffff;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.95rem;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.3);
+            color: #0a1f44;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 30px;
+            }
+
+            section p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>APA References</h1>
+</header>
+
+<main>
+<section>
+
+    <p>
+        Rohn, J., & Widener, C. (2005). <em>Twelve Pillars</em>. Jim Rohn International.
+    </p>
+
+    <p>
+        Khan Academy. (2024). Retrieved from 
+        <a href="https://www.khanacademy.org" target="_blank">https://www.khanacademy.org</a>
+    </p>
+
+    <p>
+        OpenAI. (2025). <em>AI Business Trends Report</em>.
+    </p>
+
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Romae Pryce | References Page</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <title>My Portfolio | Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Playfair Display font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* Full‑screen background */
+        body {
+            font-family: 'Playfair Display', serif;
+            margin: 0;
+            padding: 0;
+            color: #1a1a1a; 
+            min-height: 100vh;
+
+            background: url('https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=1920&q=80')
+                no-repeat center center fixed; /* image of a book with pencil */ :contentReference[oaicite:1]{index=1}
+            background-size: cover;
+        }
+
+       
+        main, header, footer {
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+
+        a {
+            text-decoration: none;
+            color: #0077cc; /* blue link color */
+            font-weight: bold;
+        }
+        a:hover {
+            color: #ffcc00; /* yellow on hover */
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 3px solid #ffcc00; 
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo {
+            width: 60px;
+            height: auto;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            color: #0077cc; /* blue */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li a {
+            font-size: 1rem;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2rem;
+            color: #0077cc;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 6px;
+            margin-bottom: 30px;
+        }
+
+        article {
+            margin-bottom: 25px;
+            padding: 18px;
+            border-radius: 8px;
+            background-color: #e6f2ff; 
+        }
+
+        article h3 {
+            margin-top: 0;
+            color: #0077cc;
+        }
+
+        article ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #ffcc00;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+                margin-top: 10px;
+            }
+            .logo-container {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="../Assets/logo.png" alt="My Logo" class="logo">
+        <h1>Romae Pryce</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Professional Resume</h2>
+
+        <article>
+            <h3>Career Objective</h3>
+            <p>
+                "To build strong animation skills and use them to help grow Jamaica’s creative industry while sharing imaginative stories with audiences worldwide."
+            </p>
+        </article>
+
+        <article>
+            <h3>Education</h3>
+            <ul>
+                <li>BSc. Animation Production – University of Technology, Jamaica (2022–2026)</li>
+            </ul>
+        </article>
+
+        <article>
+            <h3>Future Experience</h3>
+            <ul>
+                <li>Internship with Disney Animation</li>
+                <li>Commissioned Work with Warner Bros.</li>
+                <li>Game Design Collaboration with Ubisoft</li>
+            </ul>
+        </article>
+
+        <article>
+            <h3>Skills</h3>
+            <ul>
+                <li>2D Animation</li>
+                <li>Character Design and Development</li>
+                <li>Storyboarding</li>
+                <li>Digital Art</li>
+            </ul>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Romae Pryce | Resume Page</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
