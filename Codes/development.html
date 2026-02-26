@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio | Personal Development</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Playfair Display Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, #0b1f3a, #102a54);
+            color: #000;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HEADER */
+        header {
+            background: #ffffff;
+            padding: 25px 40px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            height: 60px;
+            width: auto;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0b1f3a;
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.15);
+        }
+
+        /* MAIN */
+        main {
+            flex: 1;
+            padding: 70px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        section {
+            background: #ffffff;
+            max-width: 900px;
+            width: 100%;
+            padding: 50px;
+            border-radius: 18px;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+            border-top: 8px solid #f4c430;
+        }
+
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #0b1f3a;
+            text-align: center;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.15);
+        }
+
+        article {
+            background: #f9f9f9;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-left: 6px solid #f4c430;
+            border-radius: 10px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        article:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+        }
+
+        article h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: #0b1f3a;
+        }
+
+        article p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #000;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #ffffff;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.95rem;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.3);
+            color: #0b1f3a;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            section {
+                padding: 30px;
+            }
+
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            section h2 {
+                font-size: 1.6rem;
+            }
+
+            article h3 {
+                font-size: 1.2rem;
+            }
+
+            article p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="https://as1.ftcdn.net/v2/jpg/01/84/69/10/1000_F_184691089_mozFOdvqrc27p9J4D9vQd23sJELyaJ0D.jpg" alt="Romae Pryce Logo" class="logo">
+        <h1>Romae Pryce</h1>
+    </div>
+</header>
+
+<main>
+
+<section>
+    <h2>Reflection on "Twelve Pillars"</h2>
+
+    <article>
+        <h3>Chapter 4 – Achieve Your Goals</h3>
+        <p>
+            This chapter emphasizes writing goals and reviewing them daily. 
+            I plan to apply this by setting semester goals and tracking my progress weekly.
+        </p>
+    </article>
+
+    <article>
+        <h3>Chapter 5 – The Proper Use of Time</h3>
+        <p>
+            Time is our greatest asset. I will reduce distractions 
+            such as excessive social media and dedicate structured hours to study.
+        </p>
+    </article>
+
+    <article>
+        <h3>Chapter 6 – Surround Yourself with the Best People</h3>
+        <p>
+            The people around us influence our success. I aim to associate 
+            with ambitious classmates and mentors who inspire growth.
+        </p>
+    </article>
+
+    <article>
+        <h3>Chapter 7 – Be a Lifelong Learner</h3>
+        <p>
+            Continuous education is key to success. Beyond university, 
+            I will take workshop classes and attend animation conferences.
+        </p>
+    </article>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Romae Pryce | Development Page</p>
+</footer>
+
+</body>
+</html>
